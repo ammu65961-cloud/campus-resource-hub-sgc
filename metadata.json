@@ -1,0 +1,6 @@
+{
+  "name": "Campus Resource Hub",
+  "description": "Centralised Academic Resource Management Platform for Colleges — organising lecture notes, question papers, lab manuals, and study materials across departments, semesters, and subjects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
